@@ -1,0 +1,18 @@
+{
+    "name": "ext-ownership/ownership",
+    "description": "Scoped borrow helpers and IDE stubs for the ownership PHP extension (Ownership\\OwnedVec)",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4",
+        "ext-ownership": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ownership\\": "src/"
+        }
+    },
+    "archive": {
+        "exclude": ["/ownership.php.stub.php"]
+    }
+}

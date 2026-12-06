@@ -1,0 +1,5 @@
+# User decisions — 2026-12-06 (荻島さん)
+
+1. **Performance is not a goal.** The §10.2 utility gate (speed / RSS vs the pure-PHP baseline) was not met, and that is acceptable: speed was never a requirement for this extension. The value axis is the strict ownership state-transition guarantees, not throughput. (Benchmarks in benchmarks/RESULTS.md stand as the honest negative result.)
+2. **Scalar typing stays strict.** No implicit coercion: `get("1")`, `get(1.0)`, `get(true)` throw TypeError even without strict_types. This is stricter than design §4.5 and is now the decided behavior.
+3. **Exception tree:** decided: realign to §6.3 — done. `Ownership\OwnershipException extends \LogicException` with six `Ownership\` subclasses (`MovedValueException`, `BorrowConflictException`, `ReleasedLeaseException`, `OwnerDroppedException`, `LimitExceededException`, `InternalStateException`); `Ownership\InvalidArrayException`, `Ownership\OutOfBoundsException`, and `Ownership\OverflowException` removed in favor of global SPL `\InvalidArgumentException`, `\OutOfBoundsException`, and `\OverflowException`.

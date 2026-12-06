@@ -1,0 +1,33 @@
+{
+    "config": "opcache_off",
+    "date_utc": "2026-12-06T05:31:59Z",
+    "php_version": "8.4.28",
+    "php_binary": "/usr/bin/php8.4",
+    "php_zts": false,
+    "php_debug": false,
+    "php_int_size": 8,
+    "php_package": "php8.4-cli 8.4.28-3+debsuryorg24.04.1+1",
+    "opcache_loaded": true,
+    "opcache_enabled": false,
+    "jit_enabled": false,
+    "ini": {
+        "opcache.enable_cli": "0",
+        "opcache.jit": "disable",
+        "opcache.jit_buffer_size": "0",
+        "memory_limit": "2G",
+        "zend.assertions": "-1"
+    },
+    "ownership_loaded": true,
+    "extension": "/home/hatch/workspace/ext-ownership/target/release/libownership_php.so",
+    "extension_sha256": "c9405663ef5f95a4d657e7f4377e4b0baccdd7d1f8b27552693209ba6baa42cd",
+    "cargo_profile": "release",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "ext_php_rs": "0.17.1",
+    "cpu_model": "AMD EPYC 9D25 126-Core Processor",
+    "cpus_online": 4,
+    "mem_total_mib": 7934,
+    "kernel": "7.0.0-44-generic",
+    "os": "Ubuntu 24.04.5 LTS",
+    "cpu_pinning": "taskset -c 3",
+    "loadavg_at_start": "0.84 0.67 0.70 1/454 48276"
+}

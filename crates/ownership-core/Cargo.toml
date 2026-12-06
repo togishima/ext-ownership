@@ -1,0 +1,12 @@
+[package]
+name = "ownership-core"
+version = "0.0.0"
+description = "Pure Rust ownership/borrow state machine and Vec<i64> payload (no PHP/Zend dependency)"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1.12"

@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = ["crates/spike", "crates/ownership-core", "crates/ownership-php"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+publish = false

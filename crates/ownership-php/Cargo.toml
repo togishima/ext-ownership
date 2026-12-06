@@ -1,0 +1,16 @@
+[package]
+name = "ownership-php"
+version = "0.0.0"
+description = "PHP extension binding (ext-php-rs) for ownership-core: Ownership\\OwnedVec and its leases"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+ownership-core = { path = "../ownership-core" }
+# Exact pin, same as the P0 spike; Cargo.lock pins the transitive graph.
+# Upgrading requires re-running tests/spike and tests/php (docs/adr/0001-ffi-feasibility.md §7).
+ext-php-rs = "=0.17.1"

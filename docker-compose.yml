@@ -1,0 +1,6 @@
+services:
+  verify:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: ext-ownership-verify

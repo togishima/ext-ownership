@@ -1,0 +1,1732 @@
+{
+    "env": {
+        "opcache_on": {
+            "config": "opcache_on",
+            "date_utc": "2026-12-06T05:31:59Z",
+            "php_version": "8.4.28",
+            "php_binary": "\/usr\/bin\/php8.4",
+            "php_zts": false,
+            "php_debug": false,
+            "php_int_size": 8,
+            "php_package": "php8.4-cli 8.4.28-3+debsuryorg24.04.1+1",
+            "opcache_loaded": true,
+            "opcache_enabled": true,
+            "jit_enabled": false,
+            "ini": {
+                "opcache.enable_cli": "1",
+                "opcache.jit": "disable",
+                "opcache.jit_buffer_size": "0",
+                "memory_limit": "2G",
+                "zend.assertions": "-1"
+            },
+            "ownership_loaded": true,
+            "extension": "\/home\/hatch\/workspace\/ext-ownership\/target\/release\/libownership_php.so",
+            "extension_sha256": "c9405663ef5f95a4d657e7f4377e4b0baccdd7d1f8b27552693209ba6baa42cd",
+            "cargo_profile": "release",
+            "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+            "ext_php_rs": "0.17.1",
+            "cpu_model": "AMD EPYC 9D25 126-Core Processor",
+            "cpus_online": 4,
+            "mem_total_mib": 7934,
+            "kernel": "7.0.0-44-generic",
+            "os": "Ubuntu 24.04.5 LTS",
+            "cpu_pinning": "taskset -c 3",
+            "loadavg_at_start": "0.84 0.67 0.70 1\/454 48260"
+        },
+        "opcache_off": {
+            "config": "opcache_off",
+            "date_utc": "2026-12-06T05:31:59Z",
+            "php_version": "8.4.28",
+            "php_binary": "\/usr\/bin\/php8.4",
+            "php_zts": false,
+            "php_debug": false,
+            "php_int_size": 8,
+            "php_package": "php8.4-cli 8.4.28-3+debsuryorg24.04.1+1",
+            "opcache_loaded": true,
+            "opcache_enabled": false,
+            "jit_enabled": false,
+            "ini": {
+                "opcache.enable_cli": "0",
+                "opcache.jit": "disable",
+                "opcache.jit_buffer_size": "0",
+                "memory_limit": "2G",
+                "zend.assertions": "-1"
+            },
+            "ownership_loaded": true,
+            "extension": "\/home\/hatch\/workspace\/ext-ownership\/target\/release\/libownership_php.so",
+            "extension_sha256": "c9405663ef5f95a4d657e7f4377e4b0baccdd7d1f8b27552693209ba6baa42cd",
+            "cargo_profile": "release",
+            "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+            "ext_php_rs": "0.17.1",
+            "cpu_model": "AMD EPYC 9D25 126-Core Processor",
+            "cpus_online": 4,
+            "mem_total_mib": 7934,
+            "kernel": "7.0.0-44-generic",
+            "os": "Ubuntu 24.04.5 LTS",
+            "cpu_pinning": "taskset -c 3",
+            "loadavg_at_start": "0.84 0.67 0.70 1\/454 48276"
+        }
+    },
+    "stats": {
+        "opcache_on": {
+            "read": {
+                "10000": {
+                    "A": {
+                        "import_s": {
+                            "median": 2.133e-6,
+                            "min": 1.773e-6,
+                            "max": 2.623e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.000425307,
+                            "min": 0.000410094,
+                            "max": 0.000455061,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.00042793,
+                            "min": 0.000412327,
+                            "max": 0.000456853,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21848,
+                            "min": 21596,
+                            "max": 21864,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 360,
+                            "min": 236,
+                            "max": 396,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.00024067,
+                            "min": 0.00022712,
+                            "max": 0.000263675,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.001413566,
+                            "min": 0.001369379,
+                            "max": 0.001448107,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.001653575,
+                            "min": 0.001618532,
+                            "max": 0.0016948859999999998,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 266856,
+                            "min": 266856,
+                            "max": 266856,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21736,
+                            "min": 21644,
+                            "max": 21908,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 320,
+                            "min": 304,
+                            "max": 384,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.000450384,
+                            "min": 0.000437354,
+                            "max": 0.000466669,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.000576553,
+                            "min": 0.000564285,
+                            "max": 0.000679908,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.0010328960000000002,
+                            "min": 0.001014669,
+                            "max": 0.001117262,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21900,
+                            "min": 21712,
+                            "max": 22008,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 396,
+                            "min": 380,
+                            "max": 408,
+                            "n": 7
+                        }
+                    }
+                },
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.695e-6,
+                            "min": 3.105e-6,
+                            "max": 4.717e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.004625083,
+                            "min": 0.004603911,
+                            "max": 0.005506041,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.004628778,
+                            "min": 0.004607536,
+                            "max": 0.005510757999999999,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 28316,
+                            "min": 28276,
+                            "max": 28472,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 316,
+                            "min": 236,
+                            "max": 396,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.003142654,
+                            "min": 0.003045809,
+                            "max": 0.003250855,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.015301031,
+                            "min": 0.01453214,
+                            "max": 0.016190362,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.018443685,
+                            "min": 0.017577949000000002,
+                            "max": 0.019370091,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 29684,
+                            "min": 29616,
+                            "max": 30028,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1804,
+                            "min": 1668,
+                            "max": 1828,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.004902939,
+                            "min": 0.004665893,
+                            "max": 0.005171451,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.006071578,
+                            "min": 0.005921072,
+                            "max": 0.006394631,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.011172292,
+                            "min": 0.010702328,
+                            "max": 0.011287374,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 28984,
+                            "min": 28768,
+                            "max": 29104,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1036,
+                            "min": 948,
+                            "max": 1100,
+                            "n": 7
+                        }
+                    }
+                },
+                "1000000": {
+                    "A": {
+                        "import_s": {
+                            "median": 4.507e-6,
+                            "min": 3.966e-6,
+                            "max": 5.739e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.071635417,
+                            "min": 0.065129639,
+                            "max": 0.086520195,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.07164034400000001,
+                            "min": 0.065134146,
+                            "max": 0.08652534199999999,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 69992,
+                            "min": 69888,
+                            "max": 70160,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 304,
+                            "min": 236,
+                            "max": 380,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.039388692,
+                            "min": 0.038012142,
+                            "max": 0.040392425,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.258548809,
+                            "min": 0.24358336,
+                            "max": 0.279150373,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.296645327,
+                            "min": 0.282972052,
+                            "max": 0.318028882,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 16781952,
+                            "min": 16781952,
+                            "max": 16781952,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 86268,
+                            "min": 86240,
+                            "max": 86392,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 16576,
+                            "min": 16528,
+                            "max": 16676,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.048978035,
+                            "min": 0.04688294,
+                            "max": 0.050340895,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.080000126,
+                            "min": 0.069418298,
+                            "max": 0.10918117,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.128758742,
+                            "min": 0.119090783,
+                            "max": 0.157041013,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 77704,
+                            "min": 77556,
+                            "max": 77788,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 7992,
+                            "min": 7960,
+                            "max": 8120,
+                            "n": 7
+                        }
+                    }
+                }
+            },
+            "write": {
+                "10000": {
+                    "A": {
+                        "import_s": {
+                            "median": 2.734e-6,
+                            "min": 1.843e-6,
+                            "max": 3.365e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.000642091,
+                            "min": 0.000589142,
+                            "max": 0.000807208,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.0006448350000000001,
+                            "min": 0.000591596,
+                            "max": 0.000810573,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21812,
+                            "min": 21716,
+                            "max": 22004,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 336,
+                            "min": 308,
+                            "max": 396,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.000243845,
+                            "min": 0.000228232,
+                            "max": 0.000299959,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.003872256,
+                            "min": 0.003664405,
+                            "max": 0.004177702,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.004115009,
+                            "min": 0.003892637,
+                            "max": 0.0044215470000000005,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 266856,
+                            "min": 266856,
+                            "max": 266856,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21668,
+                            "min": 21512,
+                            "max": 21920,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 308,
+                            "min": 268,
+                            "max": 380,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.000478416,
+                            "min": 0.000453249,
+                            "max": 0.000556903,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.001614427,
+                            "min": 0.00160983,
+                            "max": 0.001833294,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.002168345,
+                            "min": 0.002064971,
+                            "max": 0.002317178,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21832,
+                            "min": 21660,
+                            "max": 21908,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 396,
+                            "min": 344,
+                            "max": 456,
+                            "n": 7
+                        }
+                    }
+                },
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.676e-6,
+                            "min": 2.774e-6,
+                            "max": 4.367e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.008355185,
+                            "min": 0.007438192,
+                            "max": 0.01145171,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.008358860999999999,
+                            "min": 0.007440965999999999,
+                            "max": 0.011456077,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 28240,
+                            "min": 28152,
+                            "max": 28376,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 320,
+                            "min": 268,
+                            "max": 360,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.003085498,
+                            "min": 0.003014342,
+                            "max": 0.00332055,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.038041587,
+                            "min": 0.036201623,
+                            "max": 0.041527524,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.041055929000000005,
+                            "min": 0.039287121,
+                            "max": 0.044691239,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 29740,
+                            "min": 29640,
+                            "max": 29832,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1776,
+                            "min": 1688,
+                            "max": 1792,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.004588107,
+                            "min": 0.004469129,
+                            "max": 0.00478382,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.016233496,
+                            "min": 0.016142691,
+                            "max": 0.018094432,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.020926511000000002,
+                            "min": 0.020668173999999997,
+                            "max": 0.022653396,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 28920,
+                            "min": 28696,
+                            "max": 28992,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 920,
+                            "min": 872,
+                            "max": 1028,
+                            "n": 7
+                        }
+                    }
+                },
+                "1000000": {
+                    "A": {
+                        "import_s": {
+                            "median": 4.457e-6,
+                            "min": 4.276e-6,
+                            "max": 5.448e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.131860705,
+                            "min": 0.126483958,
+                            "max": 0.160121813,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.131865142,
+                            "min": 0.12648841500000002,
+                            "max": 0.16012621,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 69896,
+                            "min": 69828,
+                            "max": 70044,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 320,
+                            "min": 296,
+                            "max": 384,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.038313814,
+                            "min": 0.037587858,
+                            "max": 0.041399542,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.476946613,
+                            "min": 0.458508157,
+                            "max": 0.614544986,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.5157769600000001,
+                            "min": 0.496615462,
+                            "max": 0.652483358,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 16781952,
+                            "min": 16781952,
+                            "max": 16781952,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 86328,
+                            "min": 86080,
+                            "max": 86396,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 16656,
+                            "min": 16576,
+                            "max": 16676,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.046568699,
+                            "min": 0.045270696,
+                            "max": 0.049600186,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.1898785,
+                            "min": 0.181630055,
+                            "max": 0.209412607,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.236447199,
+                            "min": 0.2284704,
+                            "max": 0.25715338,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 77668,
+                            "min": 77480,
+                            "max": 77776,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 8056,
+                            "min": 7960,
+                            "max": 8136,
+                            "n": 7
+                        }
+                    }
+                }
+            },
+            "mixed": {
+                "10000": {
+                    "A": {
+                        "import_s": {
+                            "median": 2.143e-6,
+                            "min": 1.862e-6,
+                            "max": 2.955e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.000586408,
+                            "min": 0.000466418,
+                            "max": 0.000833207,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 1.442e-6,
+                            "min": 1.112e-6,
+                            "max": 1.872e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.000590664,
+                            "min": 0.00046967300000000004,
+                            "max": 0.000838034,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21708,
+                            "min": 21596,
+                            "max": 21884,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 308,
+                            "min": 268,
+                            "max": 360,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.000231367,
+                            "min": 0.000228933,
+                            "max": 0.000245507,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.002673241,
+                            "min": 0.002542585,
+                            "max": 0.002835935,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 2.023e-6,
+                            "min": 1.592e-6,
+                            "max": 2.704e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.002906621,
+                            "min": 0.002773291,
+                            "max": 0.003079689,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 266856,
+                            "min": 266856,
+                            "max": 266856,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21720,
+                            "min": 21544,
+                            "max": 21912,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 328,
+                            "min": 300,
+                            "max": 380,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.000469693,
+                            "min": 0.000441,
+                            "max": 0.000686157,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.001187848,
+                            "min": 0.001152755,
+                            "max": 0.002269046,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0.000259248,
+                            "min": 0.00024695,
+                            "max": 0.000324015,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.0019266730000000003,
+                            "min": 0.001869398,
+                            "max": 0.003279218,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 21872,
+                            "min": 21792,
+                            "max": 21984,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 468,
+                            "min": 444,
+                            "max": 536,
+                            "n": 7
+                        }
+                    }
+                },
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.775e-6,
+                            "min": 2.283e-6,
+                            "max": 4.877e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.006683853,
+                            "min": 0.005913571,
+                            "max": 0.008533362,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 1.983e-6,
+                            "min": 1.622e-6,
+                            "max": 3.385e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.006689652,
+                            "min": 0.005917476,
+                            "max": 0.008541614,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 28376,
+                            "min": 28296,
+                            "max": 28396,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 316,
+                            "min": 300,
+                            "max": 376,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.00326702,
+                            "min": 0.003099759,
+                            "max": 0.005020565,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.027067481,
+                            "min": 0.0260905,
+                            "max": 0.031760045,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 4.266e-6,
+                            "min": 3.856e-6,
+                            "max": 5.017e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.030183075,
+                            "min": 0.029323258,
+                            "max": 0.036785176999999995,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 29684,
+                            "min": 29516,
+                            "max": 29884,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1736,
+                            "min": 1688,
+                            "max": 1844,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.004765332,
+                            "min": 0.004514477,
+                            "max": 0.00499079,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.011688734,
+                            "min": 0.01154554,
+                            "max": 0.016101148,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0.003181342,
+                            "min": 0.003099049,
+                            "max": 0.003372017,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.019624882000000003,
+                            "min": 0.019319896,
+                            "max": 0.023796426,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 29736,
+                            "min": 29548,
+                            "max": 29928,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1804,
+                            "min": 1708,
+                            "max": 1820,
+                            "n": 7
+                        }
+                    }
+                },
+                "1000000": {
+                    "A": {
+                        "import_s": {
+                            "median": 4.998e-6,
+                            "min": 3.886e-6,
+                            "max": 5.318e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.117643566,
+                            "min": 0.116010081,
+                            "max": 0.128606484,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 5.619e-6,
+                            "min": 5.028e-6,
+                            "max": 8.282e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.11765399200000001,
+                            "min": 0.116019446,
+                            "max": 0.128616559,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 69944,
+                            "min": 69756,
+                            "max": 70044,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 320,
+                            "min": 304,
+                            "max": 332,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.039141032,
+                            "min": 0.037792534,
+                            "max": 0.046570181,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.374818739,
+                            "min": 0.363795431,
+                            "max": 0.384305578,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 6.11e-6,
+                            "min": 5.328e-6,
+                            "max": 9.524e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.413886542,
+                            "min": 0.403483732,
+                            "max": 0.423629133,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 16781952,
+                            "min": 16781952,
+                            "max": 16781952,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 86284,
+                            "min": 86056,
+                            "max": 86512,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 16672,
+                            "min": 16564,
+                            "max": 16752,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.048601822,
+                            "min": 0.047738099,
+                            "max": 0.054838667,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.156212563,
+                            "min": 0.146725403,
+                            "max": 0.198909507,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0.032246012,
+                            "min": 0.030643514,
+                            "max": 0.034386966,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.23844634099999998,
+                            "min": 0.228458983,
+                            "max": 0.277780643,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 85556,
+                            "min": 85488,
+                            "max": 85660,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 15888,
+                            "min": 15796,
+                            "max": 15912,
+                            "n": 7
+                        }
+                    }
+                }
+            }
+        },
+        "opcache_off": {
+            "read": {
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.636e-6,
+                            "min": 2.974e-6,
+                            "max": 4.446e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.005168425,
+                            "min": 0.004538713,
+                            "max": 0.005758148,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.005172762,
+                            "min": 0.004542348999999999,
+                            "max": 0.0057611220000000005,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 25360,
+                            "min": 25244,
+                            "max": 25504,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 364,
+                            "min": 296,
+                            "max": 384,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.003585637,
+                            "min": 0.003459999,
+                            "max": 0.003782902,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.016138915,
+                            "min": 0.015244056,
+                            "max": 0.016568628,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.019730541,
+                            "min": 0.018787059000000002,
+                            "max": 0.020154264999999998,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26920,
+                            "min": 26784,
+                            "max": 27136,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1776,
+                            "min": 1704,
+                            "max": 1924,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.00456323,
+                            "min": 0.004491763,
+                            "max": 0.0049573,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.005956064,
+                            "min": 0.005770307,
+                            "max": 0.006556323,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.010785883,
+                            "min": 0.01026207,
+                            "max": 0.011257539,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26204,
+                            "min": 26096,
+                            "max": 26436,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1096,
+                            "min": 1064,
+                            "max": 1148,
+                            "n": 7
+                        }
+                    }
+                }
+            },
+            "write": {
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.845e-6,
+                            "min": 3.025e-6,
+                            "max": 4.526e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.010195069,
+                            "min": 0.007861706,
+                            "max": 0.021284827,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.010199135,
+                            "min": 0.007864731,
+                            "max": 0.021288671999999998,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 25460,
+                            "min": 25384,
+                            "max": 25588,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 308,
+                            "min": 272,
+                            "max": 320,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.003638796,
+                            "min": 0.003404726,
+                            "max": 0.003743703,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.040191544,
+                            "min": 0.038075858,
+                            "max": 0.049620136,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.043861116000000006,
+                            "min": 0.041746932,
+                            "max": 0.053363839,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26884,
+                            "min": 26764,
+                            "max": 27148,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1800,
+                            "min": 1740,
+                            "max": 1876,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.004980565,
+                            "min": 0.004512884,
+                            "max": 0.005929054,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.016131754,
+                            "min": 0.015986076,
+                            "max": 0.021532978,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0,
+                            "min": 0,
+                            "max": 0,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.020966640999999998,
+                            "min": 0.020676957000000003,
+                            "max": 0.027462032,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 472,
+                            "min": 472,
+                            "max": 472,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26060,
+                            "min": 25940,
+                            "max": 26192,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 972,
+                            "min": 956,
+                            "max": 1100,
+                            "n": 7
+                        }
+                    }
+                }
+            },
+            "mixed": {
+                "100000": {
+                    "A": {
+                        "import_s": {
+                            "median": 3.816e-6,
+                            "min": 2.804e-6,
+                            "max": 5.088e-6,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.006522382,
+                            "min": 0.005716326,
+                            "max": 0.009116155,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 2.194e-6,
+                            "min": 1.783e-6,
+                            "max": 3.545e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.006529142000000001,
+                            "min": 0.005721863999999999,
+                            "max": 0.009124256,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 25376,
+                            "min": 25304,
+                            "max": 25472,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 300,
+                            "min": 236,
+                            "max": 372,
+                            "n": 7
+                        }
+                    },
+                    "B": {
+                        "import_s": {
+                            "median": 0.003580449,
+                            "min": 0.00344128,
+                            "max": 0.004230172,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.02788129,
+                            "min": 0.027297115,
+                            "max": 0.029346893,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 4.717e-6,
+                            "min": 3.455e-6,
+                            "max": 5.088e-6,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.031698733,
+                            "min": 0.030881019,
+                            "max": 0.033582153,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 2101888,
+                            "min": 2101888,
+                            "max": 2101888,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26852,
+                            "min": 26780,
+                            "max": 27096,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1816,
+                            "min": 1724,
+                            "max": 1820,
+                            "n": 7
+                        }
+                    },
+                    "C": {
+                        "import_s": {
+                            "median": 0.004679684,
+                            "min": 0.004487447,
+                            "max": 0.005339502,
+                            "n": 7
+                        },
+                        "ops_s": {
+                            "median": 0.011997296,
+                            "min": 0.011642635,
+                            "max": 0.013293546,
+                            "n": 7
+                        },
+                        "export_s": {
+                            "median": 0.003238738,
+                            "min": 0.003189725,
+                            "max": 0.003596312,
+                            "n": 7
+                        },
+                        "total_s": {
+                            "median": 0.019948957,
+                            "min": 0.019713425000000003,
+                            "max": 0.021486328000000002,
+                            "n": 7
+                        },
+                        "php_peak_delta_b": {
+                            "median": 13352,
+                            "min": 13352,
+                            "max": 13352,
+                            "n": 7
+                        },
+                        "rss_hwm_kb": {
+                            "median": 26808,
+                            "min": 26632,
+                            "max": 26988,
+                            "n": 7
+                        },
+                        "rss_hwm_delta_kb": {
+                            "median": 1828,
+                            "min": 1744,
+                            "max": 1912,
+                            "n": 7
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "verdict_n100k": {
+        "read": {
+            "speedup_end_to_end": 1.650841653619508,
+            "speedup_ops_only": 2.520107787464807,
+            "rss_hwm_reduction": 0.023581727529982444,
+            "rss_hwm_delta_reduction": 0.4257206208425721,
+            "pass_speed": false,
+            "pass_rss": false,
+            "pass": false,
+            "ops_only_would_pass": true,
+            "rss_delta_would_pass": true
+        },
+        "write": {
+            "speedup_end_to_end": 1.9619098950608633,
+            "speedup_ops_only": 2.3434007683865508,
+            "rss_hwm_reduction": 0.02757229320780097,
+            "rss_hwm_delta_reduction": 0.48198198198198194,
+            "pass_speed": false,
+            "pass_rss": false,
+            "pass": false,
+            "ops_only_would_pass": true,
+            "rss_delta_would_pass": true
+        },
+        "mixed": {
+            "speedup_end_to_end": 1.5380003303968908,
+            "speedup_ops_only": 2.3156897060023782,
+            "rss_hwm_reduction": -0.0017517854736557315,
+            "rss_hwm_delta_reduction": -0.03917050691244239,
+            "pass_speed": false,
+            "pass_rss": false,
+            "pass": false,
+            "ops_only_would_pass": true,
+            "rss_delta_would_pass": false
+        }
+    },
+    "utility_gate_met": false
+}
